@@ -46,17 +46,6 @@ I build production-ready systems, from backend architecture and frontend UI to l
 - Performance Optimization  
 - Maintainable Codebases  
 
----
-
-## 2026 Focus
-
-- Launch a production-grade SaaS products  
-- Contribute consistently to open-source  
-- Deepen DevOps & automation expertise  
-- Build systems with real-world impact  
-
----
-
 ## Connect
 
 🌍 Portfolio: https://pixellinx.co.tz  
